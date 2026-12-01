@@ -1,8 +1,8 @@
 # One-Line Tech Roast
 
-![make.fun](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)
-![make.fun rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/rank.svg)
-![make.fun reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/reward.svg)
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/Saripudin7/u-hamsyh-one-line-tech-roast-9db19b54/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/Saripudin7/u-hamsyh-one-line-tech-roast-9db19b54/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
 Entry for the [One-Line Tech Roast](https://make.fun/competitions/u-hamsyh-one-line-tech-roast-9db19b54)
 competition on make.fun — a single line roasting tech/AI, judged head-to-head
